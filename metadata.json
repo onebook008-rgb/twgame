@@ -1,0 +1,6 @@
+{
+  "name": "Starline Crane",
+  "description": "An interactive 3D online claw machine with realistic gantry mechanics, articulated 3-prong grab physics, and collectible procedural 3D prizes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

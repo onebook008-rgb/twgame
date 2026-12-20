@@ -1,0 +1,12 @@
+{
+	"appId": "com.starlinecrane.app",
+	"appName": "Starline Crane",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": true,
+		"backgroundColor": "#0e1017"
+	}
+}
